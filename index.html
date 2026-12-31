@@ -58,6 +58,14 @@
     }
     .label { margin: 0 0 9px; color: #55749e; font-size: 13px; letter-spacing: .12em; }
     .value { margin: 0; color: var(--blue); font-size: 19px; font-weight: 700; }
+    .inline-icon, .label-icon, .link-icon {
+      display: inline-block; width: 1.2em; height: 1.2em; vertical-align: -0.22em;
+      fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .inline-icon { margin-right: 7px; }
+    .label-icon { width: 1.05em; height: 1.05em; margin-right: 5px; }
+    .link-icon { width: 1em; height: 1em; margin-left: 3px; }
     .social {
       margin-top: 16px; padding: 20px 22px; display: flex; align-items: center;
       justify-content: space-between; gap: 16px; border: 1px solid #e4eaf3;
@@ -96,7 +104,7 @@
       <div class="details">
         <article class="item">
           <p class="label">興趣 · HOBBY</p>
-          <p class="value">打羽毛球 🏸</p>
+          <p class="value"><svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13 5 6m7 7 7-7M5 6l-2 2 7 7 2-2M19 6l2 2-7 7-2-2M12 13l-2 2m4-2 2 2M10 15l-2 2m6-2 2 2"/></svg>打羽毛球</p>
         </article>
         <article class="item">
           <p class="label">專長 · SKILL</p>
@@ -105,10 +113,10 @@
       </div>
       <div class="social">
         <div>
-          <p class="label">INSTAGRAM</p>
+          <p class="label"><svg class="label-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg> INSTAGRAM</p>
           <p class="value">@linkinuo900</p>
         </div>
-        <a class="link" href="https://www.instagram.com/linkinuo900/" target="_blank" rel="noopener noreferrer">追蹤我的 IG ↗</a>
+        <a class="link" href="https://www.instagram.com/linkinuo900/" target="_blank" rel="noopener noreferrer">追蹤我的 IG <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       </div>
       <footer>© <span id="year"></span> 林以諾 · 個人介紹</footer>
     </section>
